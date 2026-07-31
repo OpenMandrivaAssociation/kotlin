@@ -1,5 +1,5 @@
 Name:           kotlin
-Version:        2.0.21
+Version:        2.4.10
 Release:        1
 Summary:        Statically typed programming language
 
