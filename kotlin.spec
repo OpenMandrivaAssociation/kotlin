@@ -1,5 +1,5 @@
 Name:           kotlin
-Version:        2.4.10
+Version:        2.4.21
 Release:        1
 Summary:        Statically typed programming language
 
@@ -34,10 +34,10 @@ sed -i "s|\(KOTLIN_HOME *= *\).*|\1%{_datadir}/%{name}|" bin/*
 %install
 mkdir -p %{buildroot}%{_bindir}/
 install -m 0755 bin/kotlin %{buildroot}%{_bindir}/
-install -m 0755 bin/kotlin-dce-js %{buildroot}%{_bindir}/
 install -m 0755 bin/kotlinc %{buildroot}%{_bindir}/
 install -m 0755 bin/kotlinc-js %{buildroot}%{_bindir}/
 install -m 0755 bin/kotlinc-jvm %{buildroot}%{_bindir}/
+install -m 0755 bin/kotlinc-wasm %{buildroot}%{_bindir}/
 mkdir -p %{buildroot}%{_datadir}/%{name}/
 install -m 0644 build.txt %{buildroot}%{_datadir}/%{name}/
 mkdir -p %{buildroot}%{_datadir}/%{name}/lib/
