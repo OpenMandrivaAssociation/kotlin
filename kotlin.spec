@@ -1,7 +1,8 @@
 Name:           kotlin
 Version:        2.4.21
-Release:        1
+Release:        2
 Summary:        Statically typed programming language
+Group:          Development/Java
 
 License:        Apache-2.0
 URL:            https://kotlinlang.org/
@@ -15,6 +16,9 @@ BuildRequires:  sed
 BuildRequires:  bash
 BuildRequires:  jre-current
 Requires:       jre-current
+# Kotlin 2.4.21 jars were compiled against this package at 2.0.21 and
+# still require that exact version. This compiler is what they resolve to.
+Provides:       kotlin = 2.0.21
 BuildRequires:  fdupes
 
 
